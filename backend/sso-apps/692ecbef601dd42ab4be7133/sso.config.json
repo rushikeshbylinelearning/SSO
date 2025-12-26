@@ -1,0 +1,31 @@
+{
+  "app": {
+    "id": "692ecbef601dd42ab4be7133",
+    "name": "IT_Management",
+    "url": "http://localhost:5173/login",
+    "category": "other"
+  },
+  "sso": {
+    "portalUrl": "https://sso.bylinelms.com",
+    "clientId": "app_692ecbef601dd42ab4be7133_07f5f5c456d74e39",
+    "clientSecret": "ba7135f2c84e15906ff979b5d4743b99cb031adafcbd9f23c03ce41ad6149d1e",
+    "callbackUrl": "http://localhost:5173/login/auth/callback",
+    "redirectUrl": "http://localhost:5173/login",
+    "logoutUrl": "http://localhost:5173/login/auth/logout",
+    "enabled": true
+  },
+  "security": {
+    "tokenValidation": {
+      "algorithm": "RS256",
+      "issuer": "sso-portal",
+      "audience": "sso-apps"
+    },
+    "cors": {
+      "origin": "https://sso.bylinelms.com",
+      "credentials": true
+    }
+  },
+  "metadata": {},
+  "generatedAt": "2025-12-02T11:22:23.169Z",
+  "version": "1.0.0"
+}

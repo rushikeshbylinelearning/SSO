@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Background -->
+  <rect width="32" height="32" fill="white"/>
+  
+  <!-- BYLINE Fountain Pen Icon -->
+  <g transform="translate(6, 4)">
+    <!-- Pen cap (top rectangle) -->
+    <rect x="2" y="0" width="12" height="4" fill="black" rx="2"/>
+    
+    <!-- Pen body (trapezoid shape) -->
+    <path d="M2 4 L1 20 L15 20 L14 4 Z" fill="white" stroke="black" stroke-width="2"/>
+    
+    <!-- Ink line inside pen body -->
+    <line x1="8" y1="6" x2="8" y2="18" stroke="black" stroke-width="1"/>
+    
+    <!-- Nib circle at bottom -->
+    <circle cx="8" cy="20" r="1.5" fill="black"/>
+    
+    <!-- Writing lines under the pen -->
+    <line x1="0" y1="24" x2="16" y2="25" stroke="black" stroke-width="2"/>
+    <line x1="0" y1="27" x2="16" y2="28" stroke="#dc2626" stroke-width="2"/>
+    <line x1="0" y1="30" x2="16" y2="31" stroke="black" stroke-width="2"/>
+  </g>
+</svg>

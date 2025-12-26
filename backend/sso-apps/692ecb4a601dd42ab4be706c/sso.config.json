@@ -1,0 +1,32 @@
+{
+  "app": {
+    "id": "692ecb4a601dd42ab4be706c",
+    "name": "IT_Management",
+    "url": "https://itmanagement.bylinelms.com",
+    "description": "itr",
+    "category": "development"
+  },
+  "sso": {
+    "portalUrl": "https://sso.bylinelms.com",
+    "clientId": "app_692ecb4a601dd42ab4be706c_d8075fa6bec91629",
+    "clientSecret": "baeb4901d803af9cb61c82c5d0b3096b126fe796e054bf8325d628444156a0a3",
+    "callbackUrl": "https://itmanagement.bylinelms.com",
+    "redirectUrl": "https://itmanagement.bylinelms.com",
+    "logoutUrl": "https://itmanagement.bylinelms.com/auth/logout",
+    "enabled": true
+  },
+  "security": {
+    "tokenValidation": {
+      "algorithm": "RS256",
+      "issuer": "sso-portal",
+      "audience": "sso-apps"
+    },
+    "cors": {
+      "origin": "https://sso.bylinelms.com",
+      "credentials": true
+    }
+  },
+  "metadata": {},
+  "generatedAt": "2025-12-02T11:19:39.010Z",
+  "version": "1.0.0"
+}

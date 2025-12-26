@@ -1,0 +1,32 @@
+{
+  "app": {
+    "id": "692d324f62eae2232109c390",
+    "name": "Byline People",
+    "url": "https://attendance.bylinelms.com",
+    "description": "AMS",
+    "category": "analytics"
+  },
+  "sso": {
+    "portalUrl": "https://sso.bylinelms.com",
+    "clientId": "app_692d324f62eae2232109c390_e900d6ce03b59269",
+    "clientSecret": "b07a8fe51d274bd972e25ec121de736871746ee63d9ab6d03c9c886ce374f242",
+    "callbackUrl": "https://attendance.bylinelms.com/auth/callback",
+    "redirectUrl": "https://attendance.bylinelms.com",
+    "logoutUrl": "https://attendance.bylinelms.com/auth/logout",
+    "enabled": true
+  },
+  "security": {
+    "tokenValidation": {
+      "algorithm": "RS256",
+      "issuer": "sso-portal",
+      "audience": "sso-apps"
+    },
+    "cors": {
+      "origin": "https://sso.bylinelms.com",
+      "credentials": true
+    }
+  },
+  "metadata": {},
+  "generatedAt": "2025-12-01T06:14:39.080Z",
+  "version": "1.0.0"
+}
